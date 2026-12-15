@@ -5,9 +5,15 @@
   "ampere.configuration.section.ampere.common.toml": "Ampere Configs",
   "ampere.configuration.section.ampere.common.toml.title": "Ampere Configs",
 
-  "ampere.item.icon": "Ampere Icon",
-  "ampere.item.icon.tooltip": "You aren't supposed to have this...",
-  "ampere.item.lonsdaleite": "Lonsdaleite",
+  "item.ampere.icon": "Ampere Icon",
+  "item.ampere.icon.tooltip": "You aren't supposed to have this...",
+  "item.ampere.lonsdaleite": "Lonsdaleite",
+  "item.ampere.lithium_ingot": "Lithium Ingot",
+  "item.ampere.screwdriver": "Screwdriver",
+  "item.ampere.probe": "Probe",
 
-  "ampere.block.wire": "Wire"
+  "block.ampere.lithium_ore": "Lithium Ore",
+  "block.ampere.wire": "Wire",
+  "block.ampere.furnace": "Electric Furnace",
+  "block.ampere.power_plant": "Power Plant"
 }

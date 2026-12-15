@@ -1,0 +1,62 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "ampere:block/wire_core"
+      }
+    },
+    {
+      "apply": {
+        "model": "ampere:block/wire_side"
+      },
+      "when": {
+        "north": "side|up"
+      }
+    },
+    {
+      "apply": {
+        "model": "ampere:block/wire_side",
+        "y": 180
+      },
+      "when": {
+        "south": "side|up"
+      }
+    },
+    {
+      "apply": {
+        "model": "ampere:block/wire_side",
+        "y": 90
+      },
+      "when": {
+        "east": "side|up"
+      }
+    },
+    {
+      "apply": {
+        "model": "ampere:block/wire_side",
+        "y": 270
+      },
+      "when": {
+        "west": "side|up"
+      }
+    },
+    {
+      "apply": {
+        "model": "ampere:block/wire_side",
+        "x": 270
+      },
+      "when": {
+        "up": "side|up"
+      }
+    },
+    {
+      "apply": {
+        "model": "ampere:block/wire_side",
+        "x": 90
+      },
+      "when": {
+        "down": "side|up"
+      }
+    }
+  ]
+}
