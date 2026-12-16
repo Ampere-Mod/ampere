@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "ampere:block/wire"
+    "model": "ampere:item/wire"
   }
 }

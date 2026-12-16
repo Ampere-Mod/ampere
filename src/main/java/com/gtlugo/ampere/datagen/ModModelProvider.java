@@ -29,7 +29,7 @@ public class ModModelProvider extends ModelProvider {
     machine(blockModels, Ampere.Blocks.FURNACE);
     machine(blockModels, Ampere.Blocks.POWER_PLANT);
 
-    wire(blockModels);
+    cable(blockModels, itemModels);
   }
 
   private void machine(BlockModelGenerators blockModels, Ampere.Blocks block) {
@@ -45,8 +45,8 @@ public class ModModelProvider extends ModelProvider {
                     .select(Direction.WEST, BlockModelGenerators.Y_ROT_270)));
   }
 
-  private void wire(BlockModelGenerators blockModels) {
-    blockModels.registerSimpleItemModel(Ampere.Blocks.WIRE.get(), modLocation("block/wire"));
+  private void cable(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
+    itemModels.generateFlatItem(Ampere.Blocks.WIRE.get().asItem(), ModelTemplates.FLAT_ITEM);
 
     blockModels.blockStateOutput.accept(
         MultiPartGenerator.multiPart(Ampere.Blocks.WIRE.get())
