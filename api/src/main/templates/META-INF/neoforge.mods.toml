@@ -22,7 +22,7 @@ iconFile="icon.png" #optional
 authors="GTLugo"
 
 description='''
-Energy API for Ampere.
+A new kind of energy for the modern age.
 '''
 
 [[mixins]]
