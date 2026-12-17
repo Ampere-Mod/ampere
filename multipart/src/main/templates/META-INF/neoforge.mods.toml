@@ -1,0 +1,46 @@
+
+license="${mod_license}"
+
+issueTrackerURL="https://github.com/Ampere-Mod/ampere/issues/" #optional
+
+[[mods]] #mandatory
+
+modId="${mod_id}" #mandatory
+
+version="${mod_version}" #mandatory
+
+displayName="${mod_name}" #mandatory
+
+updateJSONURL="https://github.com/Ampere-Mod/ampere/blob/master/update.json" #optional
+
+displayURL="https://ampere.gtlugo.com/" #optional
+
+iconFile="icon.png" #optional
+
+#credits="" #optional
+
+authors="GTLugo"
+
+description='''
+Multipart support for NeoForge.
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+#[[accessTransformers]]
+#file="META-INF/accesstransformer.cfg"
+
+[[dependencies.${mod_id}]] #optional
+    modId="neoforge" #mandatory
+    type="required" #mandatory
+    versionRange="[${neo_version},)" #mandatory
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
