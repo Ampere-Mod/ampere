@@ -1,13 +1,13 @@
-package com.gtlugo.ampere;
+package com.gtlugo.ampere.standard;
 
-import com.gtlugo.ampere.common.block.BlockEntities;
-import com.gtlugo.ampere.common.block.FurnaceBlock;
-import com.gtlugo.ampere.common.block.ModBlock;
-import com.gtlugo.ampere.common.block.PowerPlantBlock;
-import com.gtlugo.ampere.common.block.wire.WireBlock;
-import com.gtlugo.ampere.common.item.ModItem;
-import com.gtlugo.ampere.common.item.ProbeItem;
-import com.gtlugo.ampere.common.item.IconItem;
+import com.gtlugo.ampere.standard.common.block.BlockEntities;
+import com.gtlugo.ampere.standard.common.block.FurnaceBlock;
+import com.gtlugo.ampere.standard.common.block.ModBlock;
+import com.gtlugo.ampere.standard.common.block.PowerPlantBlock;
+import com.gtlugo.ampere.standard.common.block.wire.WireBlock;
+import com.gtlugo.ampere.standard.common.item.ModItem;
+import com.gtlugo.ampere.standard.common.item.ProbeItem;
+import com.gtlugo.ampere.standard.common.item.IconItem;
 import com.mojang.logging.LogUtils;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;

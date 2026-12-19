@@ -68,8 +68,18 @@ configurations {
 }
 
 dependencies {
-    implementation project(':api')
-    implementation project(':multipart')
+    jarJar(implementation project(':api')) {
+        version {
+            // Version used in your workspace and bundled in mod jar
+            prefer '1.0.0-alpha.1+26.3'
+        }
+    }
+    jarJar(implementation project(':multipart')) {
+        version {
+            // Version used in your workspace and bundled in mod jar
+            prefer '1.0.0-alpha.1+26.3'
+        }
+    }
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {

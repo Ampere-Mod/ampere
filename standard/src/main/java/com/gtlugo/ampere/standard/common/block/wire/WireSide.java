@@ -1,4 +1,4 @@
-package com.gtlugo.ampere.common.block.wire;
+package com.gtlugo.ampere.standard.common.block.wire;
 
 import net.minecraft.util.StringRepresentable;
 

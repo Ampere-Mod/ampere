@@ -1,4 +1,4 @@
-package com.gtlugo.ampere.datagen;
+package com.gtlugo.ampere.standard.datagen;
 
 import net.minecraft.advancements.Advancement;
 import net.minecraft.core.registries.MultiRegistryBootstrap;

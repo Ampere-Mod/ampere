@@ -1,6 +1,7 @@
-package com.gtlugo.ampere.common.block;
+package com.gtlugo.ampere.standard.common.block;
 
-import com.gtlugo.ampere.AmpereStandard;
+import com.gtlugo.ampere.standard.AmpereStandard;
+
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.neoforged.bus.api.IEventBus;

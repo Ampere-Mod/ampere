@@ -1,4 +1,4 @@
-package com.gtlugo.ampere;
+package com.gtlugo.ampere.standard;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 

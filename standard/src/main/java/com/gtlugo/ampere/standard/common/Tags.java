@@ -1,6 +1,6 @@
-package com.gtlugo.ampere.common;
+package com.gtlugo.ampere.standard.common;
 
-import com.gtlugo.ampere.AmpereStandard;
+import com.gtlugo.ampere.standard.AmpereStandard;
 
 import net.minecraft.resources.Identifier;
 import net.minecraft.tags.BlockTags;

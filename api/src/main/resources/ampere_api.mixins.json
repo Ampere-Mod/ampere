@@ -1,6 +1,6 @@
 {
   "required": true,
-  "package": "com.gtlugo.ampere.mixin",
+  "package": "com.gtlugo.ampere.api.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [],
   "injectors": {

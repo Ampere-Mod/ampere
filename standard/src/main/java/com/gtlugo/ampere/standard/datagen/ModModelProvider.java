@@ -1,8 +1,11 @@
-package com.gtlugo.ampere.datagen;
+package com.gtlugo.ampere.standard.datagen;
 
-import com.gtlugo.ampere.AmpereStandard;
-import com.gtlugo.ampere.common.block.wire.WireBlock;
-import com.gtlugo.ampere.common.block.wire.WireSide;
+import com.gtlugo.ampere.standard.common.block.wire.WireBlock;
+import com.gtlugo.ampere.standard.common.block.wire.WireSide;
+
+import java.util.List;
+
+import com.gtlugo.ampere.standard.AmpereStandard;
 
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
@@ -47,10 +50,22 @@ public class ModModelProvider extends ModelProvider {
 
   private void cable(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
     itemModels.generateFlatItem(AmpereStandard.Blocks.WIRE.get().asItem(), ModelTemplates.FLAT_ITEM);
-
+    List.of(
+        BlockModelGenerators.condition().term(WireBlock.NORTH_WIRE, WireSide.NONE),
+        BlockModelGenerators.condition().term(WireBlock.SOUTH_WIRE, WireSide.NONE),
+        BlockModelGenerators.condition().term(WireBlock.EAST_WIRE, WireSide.NONE),
+        BlockModelGenerators.condition().term(WireBlock.WEST_WIRE, WireSide.NONE),
+        BlockModelGenerators.condition().term(WireBlock.UP_WIRE, WireSide.NONE),
+        BlockModelGenerators.condition().term(WireBlock.DOWN_WIRE, WireSide.NONE));
     blockModels.blockStateOutput.accept(
         MultiPartGenerator.multiPart(AmpereStandard.Blocks.WIRE.get())
-            .with(BlockModelGenerators.plainVariant(modLocation("block/wire_core")))
+            // .with(BlockModelGenerators.plainVariant(modLocation("block/wire_core")))
+            .with(
+                BlockModelGenerators.condition().term(WireBlock.CONNECTIONS, 2, 3, 4, 5, 6),
+                BlockModelGenerators.plainVariant(modLocation("block/wire_core")))
+            .with(
+                BlockModelGenerators.condition().term(WireBlock.CONNECTIONS, 0, 1),
+                BlockModelGenerators.plainVariant(modLocation("block/wire_core_exposed")))
             .with(
                 BlockModelGenerators.condition()
                     .term(WireBlock.NORTH_WIRE, WireSide.WIRE, WireSide.MACHINE),

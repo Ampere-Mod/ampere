@@ -1,4 +1,4 @@
-package com.gtlugo.ampere.common.item;
+package com.gtlugo.ampere.standard.common.item;
 
 import net.minecraft.world.item.Item;
 

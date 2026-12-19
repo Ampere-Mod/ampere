@@ -1,9 +1,9 @@
-package com.gtlugo.ampere.datagen;
-
+package com.gtlugo.ampere.standard.datagen;
+  
 import java.util.List;
 import java.util.Set;
 
-import com.gtlugo.ampere.AmpereStandard;
+import com.gtlugo.ampere.standard.AmpereStandard;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.LootTableProvider;

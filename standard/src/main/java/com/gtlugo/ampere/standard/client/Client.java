@@ -1,6 +1,6 @@
-package com.gtlugo.ampere.client;
+package com.gtlugo.ampere.standard.client;
 
-import com.gtlugo.ampere.AmpereStandard;
+import com.gtlugo.ampere.standard.AmpereStandard;
 import com.mojang.logging.LogUtils;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;

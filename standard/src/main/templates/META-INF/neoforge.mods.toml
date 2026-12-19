@@ -25,20 +25,20 @@ description='''
 Create power grids to electrify your world.
 '''
 
-#[[mixins]]
-#config="${mod_id}.mixins.json"
+[[mixins]]
+config="${mod_id}.mixins.json"
 
 #[[accessTransformers]]
 #file="META-INF/accesstransformer.cfg"
 
-[[dependencies.${ampere_api_id}]] #optional
+[[dependencies.${mod_id}]] #optional
     modId="${ampere_api_id}" #mandatory
     type="required" #mandatory
     versionRange="[${ampere_api_version},)" #mandatory
     ordering="BEFORE"
     side="BOTH"
 
-[[dependencies.${multipart_id}]] #optional
+[[dependencies.${mod_id}]] #optional
     modId="${multipart_id}" #mandatory
     type="required" #mandatory
     versionRange="[${multipart_version},)" #mandatory

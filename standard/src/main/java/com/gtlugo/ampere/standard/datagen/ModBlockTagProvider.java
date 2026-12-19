@@ -1,7 +1,8 @@
-package com.gtlugo.ampere.datagen;
+package com.gtlugo.ampere.standard.datagen;
 
-import com.gtlugo.ampere.AmpereStandard;
-import com.gtlugo.ampere.common.Tags;
+import com.gtlugo.ampere.standard.common.Tags;
+import com.gtlugo.ampere.standard.AmpereStandard;
+
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;

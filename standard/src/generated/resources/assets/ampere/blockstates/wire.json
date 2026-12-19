@@ -3,6 +3,17 @@
     {
       "apply": {
         "model": "ampere:block/wire_core"
+      },
+      "when": {
+        "connections": "2|3|4|5|6"
+      }
+    },
+    {
+      "apply": {
+        "model": "ampere:block/wire_core_exposed"
+      },
+      "when": {
+        "connections": "0|1"
       }
     },
     {
